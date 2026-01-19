@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+langchain
+langgraph
+langchain-aws
+boto3
+pydantic
+spacy
+bcrypt
+passlib
+python-jose
+pytest
